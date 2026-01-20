@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  ytdlp-api:
+    build: .
+    container_name: ytdlp-api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - TZ=Asia/Manila
+    # Optional: Mount a cache directory
+    # volumes:
+    #   - ./cache:/app/cache
